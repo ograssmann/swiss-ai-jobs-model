@@ -1,0 +1,171 @@
+case,year,profession,enough_jobs,openings_below_young,openings_per_young
+All inputs uncertain,2030,"Office, logistics clerks",0.9867,0.0731,1.73
+All inputs uncertain,2030,IT specialists,0.9643,0.1505,1.41
+All inputs uncertain,2030,Business specialists,0.9904,0.0564,1.55
+All inputs uncertain,2030,Managers,0.9993,0.0012,3.01
+All inputs uncertain,2030,"Engineers, scientists",0.9875,0.0598,1.52
+All inputs uncertain,2030,Engineering technicians,0.9973,0.0315,1.52
+All inputs uncertain,2030,"Law, social work, culture",0.9955,0.0244,1.56
+All inputs uncertain,2030,"Sales, security",0.9906,0.0249,1.57
+All inputs uncertain,2030,Teachers,0.9929,0.0191,1.4
+All inputs uncertain,2030,"Doctors, nurses, therapists",0.9997,0.0027,1.67
+All inputs uncertain,2030,Medical assistants,0.9995,0.0126,1.73
+All inputs uncertain,2030,"Care, childcare",0.9983,0.0047,1.93
+All inputs uncertain,2030,"Hospitality, hair, caretakers",0.9875,0.0347,1.66
+All inputs uncertain,2030,"Drivers, machine operators",0.9932,0.0008,2.3
+All inputs uncertain,2030,"Trades, construction",0.9393,0.1509,1.38
+All inputs uncertain,2030,Farming,0.9959,0.2245,1.3
+All inputs uncertain,2030,"Cleaners, helpers",0.9731,0.0002,2.76
+All inputs uncertain,2035,"Office, logistics clerks",0.8743,0.1876,1.62
+All inputs uncertain,2035,IT specialists,0.8019,0.2652,1.34
+All inputs uncertain,2035,Business specialists,0.9057,0.1235,1.53
+All inputs uncertain,2035,Managers,0.9855,0.0028,2.93
+All inputs uncertain,2035,"Engineers, scientists",0.9037,0.1074,1.51
+All inputs uncertain,2035,Engineering technicians,0.9511,0.0671,1.41
+All inputs uncertain,2035,"Law, social work, culture",0.9491,0.0504,1.57
+All inputs uncertain,2035,"Sales, security",0.889,0.0592,1.48
+All inputs uncertain,2035,Teachers,0.9542,0.025,1.37
+All inputs uncertain,2035,"Doctors, nurses, therapists",0.9954,0.0029,1.63
+All inputs uncertain,2035,Medical assistants,0.9913,0.0123,1.7
+All inputs uncertain,2035,"Care, childcare",0.9871,0.004,1.9
+All inputs uncertain,2035,"Hospitality, hair, caretakers",0.8989,0.0593,1.58
+All inputs uncertain,2035,"Drivers, machine operators",0.9442,0.0015,2.22
+All inputs uncertain,2035,"Trades, construction",0.7766,0.1766,1.34
+All inputs uncertain,2035,Farming,0.9672,0.2371,1.24
+All inputs uncertain,2035,"Cleaners, helpers",0.9108,0.0002,2.69
+AI slow,2030,"Office, logistics clerks",1.0,0.004,2.02
+AI slow,2030,IT specialists,0.9995,0.0106,1.65
+AI slow,2030,Business specialists,0.9999,0.004,1.72
+AI slow,2030,Managers,1.0,0.0,3.19
+AI slow,2030,"Engineers, scientists",0.9997,0.0079,1.67
+AI slow,2030,Engineering technicians,0.9998,0.0114,1.6
+AI slow,2030,"Law, social work, culture",0.9999,0.0037,1.67
+AI slow,2030,"Sales, security",0.9965,0.0137,1.62
+AI slow,2030,Teachers,0.9952,0.0198,1.39
+AI slow,2030,"Doctors, nurses, therapists",0.9998,0.0029,1.65
+AI slow,2030,Medical assistants,0.9996,0.0151,1.7
+AI slow,2030,"Care, childcare",0.9985,0.0065,1.88
+AI slow,2030,"Hospitality, hair, caretakers",0.9947,0.0271,1.67
+AI slow,2030,"Drivers, machine operators",0.9946,0.001,2.29
+AI slow,2030,"Trades, construction",0.9498,0.1572,1.37
+AI slow,2030,Farming,0.9971,0.2266,1.29
+AI slow,2030,"Cleaners, helpers",0.9741,0.0002,2.72
+AI slow,2035,"Office, logistics clerks",0.9998,0.0028,2.11
+AI slow,2035,IT specialists,0.9973,0.0069,1.72
+AI slow,2035,Business specialists,0.9995,0.0024,1.82
+AI slow,2035,Managers,1.0,0.0,3.2
+AI slow,2035,"Engineers, scientists",0.998,0.0043,1.76
+AI slow,2035,Engineering technicians,0.9979,0.0111,1.54
+AI slow,2035,"Law, social work, culture",0.999,0.0025,1.77
+AI slow,2035,"Sales, security",0.9794,0.0137,1.58
+AI slow,2035,Teachers,0.9792,0.0225,1.35
+AI slow,2035,"Doctors, nurses, therapists",0.9982,0.0028,1.61
+AI slow,2035,Medical assistants,0.9971,0.0142,1.66
+AI slow,2035,"Care, childcare",0.99,0.0063,1.83
+AI slow,2035,"Hospitality, hair, caretakers",0.9691,0.0276,1.63
+AI slow,2035,"Drivers, machine operators",0.9719,0.0009,2.23
+AI slow,2035,"Trades, construction",0.8342,0.1674,1.35
+AI slow,2035,Farming,0.9791,0.2278,1.25
+AI slow,2035,"Cleaners, helpers",0.9191,0.0003,2.64
+AI fast,2030,"Office, logistics clerks",0.9902,0.1682,1.3
+AI fast,2030,IT specialists,0.9474,0.4579,1.03
+AI fast,2030,Business specialists,0.9924,0.1085,1.31
+AI fast,2030,Managers,1.0,0.0,2.75
+AI fast,2030,"Engineers, scientists",0.9877,0.1183,1.31
+AI fast,2030,Engineering technicians,0.9982,0.0453,1.41
+AI fast,2030,"Law, social work, culture",0.9954,0.0358,1.41
+AI fast,2030,"Sales, security",0.9858,0.0338,1.5
+AI fast,2030,Teachers,0.9923,0.0132,1.44
+AI fast,2030,"Doctors, nurses, therapists",0.9997,0.002,1.71
+AI fast,2030,Medical assistants,0.9995,0.0102,1.78
+AI fast,2030,"Care, childcare",0.9981,0.0039,2.0
+AI fast,2030,"Hospitality, hair, caretakers",0.9856,0.0355,1.63
+AI fast,2030,"Drivers, machine operators",0.9925,0.0008,2.31
+AI fast,2030,"Trades, construction",0.9315,0.1444,1.39
+AI fast,2030,Farming,0.9956,0.222,1.3
+AI fast,2030,"Cleaners, helpers",0.9722,0.0001,2.81
+AI fast,2035,"Office, logistics clerks",0.5962,0.657,0.83
+AI fast,2035,IT specialists,0.3759,0.8047,0.65
+AI fast,2035,Business specialists,0.7545,0.358,1.11
+AI fast,2035,Managers,0.9904,0.0,2.45
+AI fast,2035,"Engineers, scientists",0.7589,0.2814,1.17
+AI fast,2035,Engineering technicians,0.8962,0.1447,1.24
+AI fast,2035,"Law, social work, culture",0.8975,0.0982,1.33
+AI fast,2035,"Sales, security",0.7454,0.1158,1.3
+AI fast,2035,Teachers,0.9454,0.0173,1.42
+AI fast,2035,"Doctors, nurses, therapists",0.9953,0.0016,1.68
+AI fast,2035,Medical assistants,0.9919,0.0097,1.75
+AI fast,2035,"Care, childcare",0.9868,0.0024,1.99
+AI fast,2035,"Hospitality, hair, caretakers",0.8391,0.074,1.49
+AI fast,2035,"Drivers, machine operators",0.9285,0.0013,2.17
+AI fast,2035,"Trades, construction",0.7048,0.187,1.33
+AI fast,2035,Farming,0.9618,0.259,1.22
+AI fast,2035,"Cleaners, helpers",0.8988,0.0001,2.73
+AI very fast,2030,"Office, logistics clerks",0.9826,0.2783,1.19
+AI very fast,2030,IT specialists,0.9039,0.6418,0.89
+AI very fast,2030,Business specialists,0.9881,0.1725,1.24
+AI very fast,2030,Managers,1.0,0.0,2.66
+AI very fast,2030,"Engineers, scientists",0.9789,0.1867,1.23
+AI very fast,2030,Engineering technicians,0.9973,0.0586,1.38
+AI very fast,2030,"Law, social work, culture",0.9933,0.0537,1.37
+AI very fast,2030,"Sales, security",0.9842,0.037,1.49
+AI very fast,2030,Teachers,0.9919,0.0121,1.45
+AI very fast,2030,"Doctors, nurses, therapists",0.9997,0.0019,1.72
+AI very fast,2030,Medical assistants,0.9995,0.0098,1.8
+AI very fast,2030,"Care, childcare",0.9983,0.0034,2.02
+AI very fast,2030,"Hospitality, hair, caretakers",0.9844,0.0358,1.63
+AI very fast,2030,"Drivers, machine operators",0.9926,0.0007,2.33
+AI very fast,2030,"Trades, construction",0.9313,0.1394,1.4
+AI very fast,2030,Farming,0.9959,0.2166,1.31
+AI very fast,2030,"Cleaners, helpers",0.9732,0.0001,2.83
+AI very fast,2035,"Office, logistics clerks",0.0931,0.987,-0.03
+AI very fast,2035,IT specialists,0.0136,0.9979,-0.21
+AI very fast,2035,Business specialists,0.2735,0.8946,0.6
+AI very fast,2035,Managers,0.8696,0.0036,1.94
+AI very fast,2035,"Engineers, scientists",0.3021,0.8152,0.72
+AI very fast,2035,Engineering technicians,0.6923,0.4256,1.04
+AI very fast,2035,"Law, social work, culture",0.6248,0.461,1.02
+AI very fast,2035,"Sales, security",0.5352,0.2803,1.15
+AI very fast,2035,Teachers,0.9387,0.0187,1.45
+AI very fast,2035,"Doctors, nurses, therapists",0.9949,0.0014,1.73
+AI very fast,2035,Medical assistants,0.9913,0.0089,1.81
+AI very fast,2035,"Care, childcare",0.9896,0.0016,2.08
+AI very fast,2035,"Hospitality, hair, caretakers",0.7521,0.1075,1.41
+AI very fast,2035,"Drivers, machine operators",0.9243,0.0014,2.17
+AI very fast,2035,"Trades, construction",0.6535,0.1952,1.32
+AI very fast,2035,Farming,0.9598,0.2571,1.23
+AI very fast,2035,"Cleaners, helpers",0.9088,0.0001,2.79
+No net immigration,2030,"Office, logistics clerks",0.9952,0.2227,1.4
+No net immigration,2030,IT specialists,0.9874,0.3483,1.16
+No net immigration,2030,Business specialists,0.998,0.192,1.31
+No net immigration,2030,Managers,0.9998,0.0018,2.72
+No net immigration,2030,"Engineers, scientists",0.9984,0.205,1.29
+No net immigration,2030,Engineering technicians,0.9995,0.171,1.28
+No net immigration,2030,"Law, social work, culture",0.9993,0.1552,1.31
+No net immigration,2030,"Sales, security",0.9998,0.2557,1.21
+No net immigration,2030,Teachers,0.9999,0.2633,1.13
+No net immigration,2030,"Doctors, nurses, therapists",1.0,0.0352,1.46
+No net immigration,2030,Medical assistants,1.0,0.0862,1.5
+No net immigration,2030,"Care, childcare",1.0,0.0623,1.64
+No net immigration,2030,"Hospitality, hair, caretakers",0.9998,0.2118,1.33
+No net immigration,2030,"Drivers, machine operators",1.0,0.0181,1.95
+No net immigration,2030,"Trades, construction",0.9978,0.5439,0.96
+No net immigration,2030,Farming,0.9954,0.4893,1.01
+No net immigration,2030,"Cleaners, helpers",1.0,0.0021,2.33
+No net immigration,2035,"Office, logistics clerks",0.9339,0.374,1.23
+No net immigration,2035,IT specialists,0.8997,0.4716,1.04
+No net immigration,2035,Business specialists,0.9694,0.2911,1.26
+No net immigration,2035,Managers,0.9982,0.0058,2.65
+No net immigration,2035,"Engineers, scientists",0.9773,0.2809,1.26
+No net immigration,2035,Engineering technicians,0.9896,0.2727,1.18
+No net immigration,2035,"Law, social work, culture",0.9903,0.2107,1.31
+No net immigration,2035,"Sales, security",0.9896,0.3812,1.1
+No net immigration,2035,Teachers,0.9976,0.298,1.1
+No net immigration,2035,"Doctors, nurses, therapists",0.9998,0.0372,1.44
+No net immigration,2035,Medical assistants,0.9982,0.0898,1.48
+No net immigration,2035,"Care, childcare",0.9998,0.0563,1.62
+No net immigration,2035,"Hospitality, hair, caretakers",0.9904,0.2649,1.26
+No net immigration,2035,"Drivers, machine operators",0.9993,0.0261,1.87
+No net immigration,2035,"Trades, construction",0.9739,0.5831,0.92
+No net immigration,2035,Farming,0.9629,0.5295,0.97
+No net immigration,2035,"Cleaners, helpers",1.0,0.0023,2.28

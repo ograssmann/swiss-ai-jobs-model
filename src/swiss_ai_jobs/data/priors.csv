@@ -1,0 +1,34 @@
+name,distribution,a,b,c,unit,basis,source,meaning
+ai_speed,lognormal,1,0.541,,factor,study and judgement,"Bick et al. 2026 (speed 1); width: author",Speed of AI compared with the US trend of 2023 to 2026 (80% of the values between 0.5 and 2)
+ai_ability,pert,30,50,100,% of time,study and judgement,Eloundou et al. 2024,Share of the time in open tasks that AI can save
+robots,triangular_down,0,171,,thousand jobs in 2035,study and judgement,McKinsey 2026 (25% of the potential = 171),Work done by robots
+health_cuts,beta,1,4,,share,judgement,author,Share of the saved time in health and teaching that leads to fewer jobs
+growth,normal,13,4.5,,thousand jobs a year,study and judgement,economiesuisse 2024,New jobs through economic growth
+immigration,normal,62,18,,thousand people a year,data,BFS 2025 and 2026; mean of 2011 to 2025: 67,Net immigration
+pass_through,pert,40,100,120,%,judgement,author,Share of the savings that lowers prices
+commuters,pert,0,6,12,thousand a year,data,BFS 2026 (2015 to 2026: 10),More cross-border commuters
+participation,pert,-4,2,8,thousand a year,data,Eurostat 2025 (2015 to 2025: 4),More people of working age who work
+care,pert,1.5,3.4,6,thousand jobs a year,study,Mercay et al. 2021,Jobs for the care of older people
+hours,normal,-0.3,0.12,,% a year,data,BFS 2025,Change of working hours per person
+pay,pert,0.05,0.5,1.5,% a year,judgement,author; checked in the backtest,Additional pay rise where workers are missing
+avoid,triangular_down,0,50,,%,study and judgement,Goller et al. 2025 (first signs),Fewer beginners in AI-exposed fields from 2030
+protection,pert,50,100,110,%,study and judgement,Pizzinelli et al. 2023,Strength of the protection of jobs
+reaction_time,lognormal,100,0.35,,%,judgement,author,Reaction time of employers (100 = 1 to 5 years)
+concentration,uniform,10,30,,%,judgement,author,Share of large firms that make the cuts
+absorb,uniform,25,75,,%,judgement,author,Share of job changes that absorb cuts
+exit_rate,pert,60,100,150,%,study and judgement,Fluder et al. 2017,People who stop working after a dismissal (100 = study)
+find_rate,pert,60,100,140,%,study and judgement,Fluder et al. 2017,Speed of finding a new job (100 = study)
+move,uniform,5,30,,% a year,judgement,author; BFS 2024,Surplus workers who change to a field with a shortage
+immigrant_spending,uniform,25,55,,jobs per 100 workers,judgement,author; BFS 2026,Jobs created by the spending of immigrants
+income_loss,uniform,15,50,,%,judgement,author,Income lost without work
+growth_stop,uniform,2,5,,% without work,judgement,author,Unemployment at which growth stops
+pay_reaction,pert,0,0.5,1,% a year,judgement,author,Pay reaction where fewer young people start
+choice_elasticity,pert,0.2,1,1.5,,study,Schweri and Hartog 2015; Beffy et al. 2012,Reaction of the choice of young people to pay
+immigrants_working,normal,62,4,,%,data,BFS 2024,Share of net immigrants who work
+demand_elasticity,normal,0.55,0.12,,,study,Lichter et al. 2015,Fewer jobs in % if pay rises by 1%
+spending_loop,normal,0.403,0.06,,,data,BFS 2026,Share of the savings that creates new jobs
+unexplained,normal,0,49.6,,thousand in 2035,backtest,5-year error of 37 times the square root of 9/5,Error of the total that the model cannot explain
+start_vacancies,pert,0,1,3.6,factor,data and judgement,Eurostat 2025 (vacancies above the mean of 2011 to 2019),Shortage at the start
+start_unemployed,uniform,0,1.5,,factor,data and judgement,Eurostat 2025 (unemployed above the mean of 2011 to 2019),Surplus at the start
+shift_size,pert,0,0.2,0.6,share,backtest and judgement,Eurostat 2015 to 2025; share: author,Part of the error by profession that becomes a gap
+shift_trend,uniform,0,1,,share,judgement,author,1: same direction as 2015 to 2025; 0: random direction

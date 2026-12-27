@@ -1,0 +1,35 @@
+{
+ "weighted_by_fit": {
+  "p10": -242.7,
+  "median": -95.4,
+  "p90": 72.6,
+  "s1": 0.7906,
+  "s2": 0.8083,
+  "s3": 0.5875,
+  "s4": 0.6822,
+  "s5": 0.6844,
+  "people_lack": 0.8128,
+  "hands_lack": 0.5929,
+  "people": -3.36,
+  "hands": -1.0,
+  "information": -2.14,
+  "all_kinds_lack": 0.5215
+ },
+ "unweighted": {
+  "p10": -263.3,
+  "median": -93.7,
+  "p90": 95.7,
+  "s1": 0.7661,
+  "s2": 0.7859,
+  "s3": 0.5767,
+  "s4": 0.6833,
+  "s5": 0.6672,
+  "people_lack": 0.7896,
+  "hands_lack": 0.5825,
+  "people": -3.36,
+  "hands": -1.0,
+  "information": -2.14,
+  "all_kinds_lack": 0.5144
+ },
+ "effective_scenarios": 3216
+}

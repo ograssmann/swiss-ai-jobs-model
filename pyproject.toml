@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiss-ai-jobs"
+version = "1.0.0"
+description = "Jobs and workers in 17 Swiss professions until 2035: AI, ageing and immigration in one model"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Oliver Grassmann" }]
+dependencies = []
+
+[project.optional-dependencies]
+full = ["numpy>=1.26", "scipy>=1.11"]
+test = ["pytest", "numpy>=1.26", "scipy>=1.11"]
+
+[project.scripts]
+swiss-ai-jobs = "swiss_ai_jobs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+swiss_ai_jobs = ["data/*.csv", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

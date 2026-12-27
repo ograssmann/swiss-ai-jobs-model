@@ -1,0 +1,18 @@
+profession,group,jobs_thousand,ai_limit,ai_start,share_retiring,share_beginners,median_pay_chf,saved_time_stays,job_cut_factor,growth_weight,share_public_admin,share_health_education,ai_exposed
+"Office, logistics clerks",information,597.41,0.3277,0.032554,0.14532,0.10294,6327,0,0.875,-0.254,0.087,0.1,1
+IT specialists,information,245.94,0.381,0.044758,0.04443,0.06024,9608,0,0.816,1.691,0.085,0.055,1
+Business specialists,information,482.14,0.2748,0.03006,0.08805,0.11297,8645,0,0.777,2.447,0.081,0.07,1
+Managers,managers,431.57,0.235,0.026743,0.10925,0.07485,10004,0,0.683,2.492,0.05,0.095,0
+"Engineers, scientists",information,221.75,0.2581,0.031235,0.03986,0.05535,8730,0,0.734,1.471,0.085,0.055,1
+Engineering technicians,hands,225.94,0.1752,0.017409,0.04182,0.04996,7507,0,0.737,0.426,0.077,0.09,0
+"Law, social work, culture",information,313.57,0.2006,0.022242,0.05715,0.0741,8167,0,0.752,1.206,0.085,0.055,1
+"Sales, security",information,227.51,0.1566,0.011881,0.04389,0.04211,5275,0,0.803,-0.097,0.069,0.04,0
+Teachers,people,240.29,0.1874,0.022683,0.0432,0.05997,9697,1,0.702,0.234,0,1,0
+"Doctors, nurses, therapists",people,259.13,0.183,0.022141,0.04658,0.06468,8000,1,0.628,0,0,1,0
+Medical assistants,people,165.95,0.152,0.015101,0.03072,0.0367,6203,1,0.739,0,0,1,0
+"Care, childcare",people,155.16,0.0776,0.005883,0.02993,0.02872,5629,1,0.782,0,0,1,0
+"Hospitality, hair, caretakers",hands,287.4,0.1015,0.007703,0.05544,0.0532,4927,0,0.787,1.142,0.069,0.04,0
+"Drivers, machine operators",hands,184.48,0.0774,0.004192,0.04836,0.03154,5893,0,0.797,0.361,0.007,0.032,0
+"Trades, construction",hands,455.76,0.0669,0.004594,0.08031,0.08683,6173,0,0.769,1.301,0.007,0.029,0
+Farming,hands,127.21,0.0811,0.005127,0.02801,0.02126,5505,0,0.766,-0.245,0.024,0.038,0
+"Cleaners, helpers",hands,264.68,0.0319,0.001323,0.0677,0.04457,4940,0,0.82,0.824,0.029,0.12,0

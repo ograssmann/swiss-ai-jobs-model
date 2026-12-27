@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this model as below."
+title: "Swiss AI jobs model"
+version: 1.0.0
+date-released: 2026-12-27
+authors:
+  - family-names: Grassmann
+    given-names: Oliver
+license: MIT
